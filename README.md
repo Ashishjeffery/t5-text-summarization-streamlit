@@ -40,3 +40,5 @@ raw text and generate concise summaries interactively.
 
 ## ▶️ How to Run the Application
 1. Install dependencies:
+2. streamlit run streamlit_app.py
+
